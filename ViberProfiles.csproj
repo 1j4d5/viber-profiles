@@ -12,8 +12,8 @@
     <AssemblyTitle>Viber Profiles</AssemblyTitle>
     <Product>Viber Profiles</Product>
     <Company>imjaadh.me</Company>
-    <Copyright>Copyright (c) 2026 imjaadh.me</Copyright>
-    <Version>1.0.0</Version>
+    <Copyright>Copyright (c) 2026 imjaadh.me. MIT License with Commons Clause. Not for sale.</Copyright>
+    <Version>1.0.1</Version>
     <ApplicationIcon>app.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <DebugType>none</DebugType>

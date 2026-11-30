@@ -65,8 +65,16 @@ This creates `dist\ViberProfiles.exe`. If PowerShell blocks the script, run
 
 ## Credit and licence
 
-Created by [imjaadh.me](https://imjaadh.me). Released under the [MIT License](LICENSE): you can use,
-change and share it, as long as you keep the copyright and licence notice.
+Created by [imjaadh.me](https://imjaadh.me). Released under the
+[MIT License with the Commons Clause](LICENSE).
+
+- **You can** use, change and share it for free, as long as you keep the full licence notice and the
+  imjaadh.me copyright.
+- **You can't sell it.** That includes charging for a product or service, including hosting or support,
+  whose value comes entirely or substantially from this software.
+
+The source code is public, but because selling isn't allowed, this isn't an OSI-approved open-source
+licence. This summary is only a guide; the [LICENSE](LICENSE) file has the actual terms.
 
 This is an unofficial project. It isn't affiliated with or endorsed by Viber or Rakuten. Viber is a
 trademark of its owner.
